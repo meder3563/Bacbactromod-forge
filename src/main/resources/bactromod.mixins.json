@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "de.daniel.bactromod.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "features.boatmap.MixinItemInHandRenderer",
+    "features.fullbright.MixinLightTexture",
+    "features.lowfire.MixinScreenEffectRenderer",
+    "features.lowshield.MixinItemInHandRendererShield",
+    "features.nopumpkinblur.MixinGui"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

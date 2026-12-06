@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[61,)"
+license = "LGPL-3.0-only"
+
+[[mods]]
+modId = "bactromod"
+version = "3.5"
+displayName = "BactroMod (Forge port)"
+authors = "Bactrosaurus (original author); FurnyGo, Libreh (contributors)"
+description = '''
+Unofficial Forge port of BactroMod: fullbright, no pumpkin blur, lower fire/shield, maps in boats.
+Original: https://github.com/Bactrosaurus/bactromod
+'''
+displayTest = "IGNORE_SERVER_VERSION"
+
+[[mixins]]
+config = "bactromod.mixins.json"
+
+[[dependencies.bactromod]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.11,1.22)"
+ordering = "NONE"
+side = "CLIENT"
