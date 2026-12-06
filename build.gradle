@@ -31,3 +31,9 @@ dependencies {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes('MixinConfigs': 'bactromod.mixins.json')
+    }
+}
